@@ -38,7 +38,7 @@ A typical learning note may include:
 - Quick revision notes
 - Practice questions or activities
 
-The goal is to move from memorizing a definition to building a useful mental model.
+The goal is to move from memorizing a definition to building a meaningful workflow.
 
 For example, learning React is not only about memorizing hooks. It is also about understanding rendering, state updates, component relationships, effects, references, and data flow. Learning Git is not only about remembering commands. It is about understanding project history, commits, branches, collaboration, recovery, and the reason teams use version control.
 
