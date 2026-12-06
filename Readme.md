@@ -21,7 +21,7 @@ The repository currently covers topics from several areas of software developmen
 - Git and GitHub workflows
 - Interview questions and preparation material
 
-The repository includes both Markdown notes and PDF resources. Markdown is used for detailed explanations, code examples, topic breakdowns, and practical learning modules. PDFs are included as additional reference material for revision and deeper study.
+The repository includes both Markdown notes and PDF resources. Markdown is used for detailed explanations, code examples, topic breakdowns, and practical learning modules. PDFs are included as additional reference material for revision and deeper study of the topic.
 
 The notes are not intended to be a formal textbook or an official replacement for documentation. They are personal learning resources written in a way that makes concepts easier to understand and remember. Official documentation should still be consulted for the most accurate and up-to-date information, especially when working with tools, frameworks, APIs, and production systems.
 
