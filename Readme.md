@@ -33,7 +33,6 @@ A typical learning note may include:
 - Code examples
 - Step-by-step breakdowns
 - Comparisons between similar ideas
-- Common beginner mistakes
 - Practical use cases
 - Quick revision notes
 - Practice questions or activities
